@@ -1,0 +1,9 @@
+# /Al Syed Dental Surgery/
+
+Canonical Origin: https://haseeb-demo.github.io/al-syed-dental-surgery
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/al-syed-dental-surgery/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/al-syed-dental-surgery/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/al-syed-dental-surgery/robots.txt): Crawler rules and permissions.
